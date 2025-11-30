@@ -44,7 +44,7 @@ The script `UpSet_Pipeline.R` contains pre-loaded data vectors representing stat
 ## Usage
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/CRLM-Pathway-Intersection.git
+    git clone https://github.com/hossein-noorollahi/Integrated-Pathway-Intersection-Pipeline.git
     ```
 2.  Open `UpSet_Pipeline.R` in RStudio.
 3.  Run the script.
